@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+<title>تجربة كود B7 · باور</title>
+<meta name="description" content="تجربة ترفيهية تفاعلية غير رسمية من محتوى باور: جرّب طلب وجبات باور واستخدم كود B7.">
+<meta name="theme-color" content="#111214">
+<meta property="og:title" content="تجربة كود B7">
+<meta property="og:description" content="جرّب الطلب، طبّق كود B7، وانتظر المفاجأة.">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/ibm-plex-sans-arabic@5/400.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/ibm-plex-sans-arabic@5/500.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/ibm-plex-sans-arabic@5/600.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/ibm-plex-sans-arabic@5/700.css">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="stage" id="stage">
+  <div class="device-holder" id="deviceHolder">
+    <div class="device" id="device">
+      <span class="btn-side btn-action"></span>
+      <span class="btn-side btn-vol-up"></span>
+      <span class="btn-side btn-vol-down"></span>
+      <span class="btn-side btn-power"></span>
+      <div class="bezel">
+        <div class="screen" id="screen">
+          <div class="statusbar" id="statusbar">
+            <span class="sb-time" id="sbTime">9:41</span>
+            <span class="island"><span class="island-cam"></span></span>
+            <span class="sb-icons" id="sbIcons"></span>
+          </div>
+          <div class="app" id="app"></div>
+          <div class="layer-overlay" id="overlay"></div>
+          <div class="layer-notif" id="notifLayer"></div>
+          <div class="toast" id="toast"></div>
+          <div class="home-indicator"></div>
+        </div>
+      </div>
+    </div>
+    <div class="under-device">
+      <button class="mute-btn" id="muteBtn" type="button" aria-label="كتم المؤثرات"></button>
+      <p class="disclaimer">تجربة ترفيهية غير رسمية من محتوى باور · غير تابعة لتطبيق جاهز · لا توجد طلبات أو مدفوعات حقيقية</p>
+    </div>
+  </div>
+</div>
+
+<!-- تسجيل أبو نوح: ضع الملف في assets/audio/abunooh-call.mp3 -->
+<audio id="callAudio" preload="none" playsinline>
+  <source src="assets/audio/abunooh-call.mp3" type="audio/mpeg">
+</audio>
+
+<script src="js/config.js"></script>
+<script src="js/icons.js"></script>
+<script src="js/sound.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
